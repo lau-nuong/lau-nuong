@@ -1,0 +1,38 @@
+{
+  "name": "restaurant-attendance-system",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Hệ thống quản lý chấm công nhân viên nhà hàng Lẩu Nướng Sân Banh",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node server/index.js",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^0.487.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "@tailwindcss/vite": "^4.1.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.22.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "globals": "^16.0.0",
+    "tailwindcss": "^4.1.3",
+    "typescript": "~5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
